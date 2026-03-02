@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ExternalDataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e470e4e4-4fa9-4c3d-9893-5f22e1bb8f5f">
+  <producedTypes>
+    <objectType typeId="9018f050-16f9-43fe-b3ce-c7ef6b8f8923" valueTypeId="81197f6d-fd27-4b65-8faf-24260aa4ed7b"/>
+  </producedTypes>
+  <name>ТестоваяВнешняяОбработка</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тестовая внешняя обработка</value>
+  </synonym>
+  <containedObjects classId="c3831ec8-d8d5-4f93-8a22-f9bfae07327f" objectId="40ffa8e7-497c-4da4-b020-d03591dadfb2"/>
+  <defaultForm>ExternalDataProcessor.ТестоваяВнешняяОбработка.Form.Форма</defaultForm>
+  <forms uuid="94fad32c-c213-4c6f-a0eb-6e836b1c84c1">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:ExternalDataProcessor>

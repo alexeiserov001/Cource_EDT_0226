@@ -1,0 +1,914 @@
+!SESSION 2026-02-11 18:34:48.710 -----------------------------------------------
+eclipse.buildId=2025.1.5.34
+java.version=17.0.16
+java.vendor=Axiom JSC
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=ru_RU
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -data C:\Project EDT
+
+!ENTRY com._1c.g5.v8.dt.core 1 0 2026-02-11 18:35:56.283
+!MESSAGE java.vm.name=OpenJDK 64-Bit Server VM
+
+!ENTRY com._1c.g5.v8.dt.core 1 0 2026-02-11 18:35:56.671
+!MESSAGE java.vm.info=mixed mode, sharing
+
+!ENTRY com.e1c.g5.v8.dt.platform.standaloneserver.wst.core 1 0 2026-02-11 18:36:36.982
+!MESSAGE Начат однократный процесс перевода на новую версию: Переключение на сервер отладки, встроенный в автономный сервер.
+
+!ENTRY com.company1c.link.ide.edt 1 0 2026-02-11 18:36:42.413
+!MESSAGE iLOG: 1C:Link addon is initializing. Web config state is in C:\Project EDT\.metadata\.plugins\com.company1c.link.ide.edt
+
+!ENTRY org.eclipse.ui.navigator 4 0 2026-02-11 18:36:58.572
+!MESSAGE An extension already exists with id "org.eclipse.wst.server.ui.ServersView.content.root".
+
+!ENTRY com._1c.g5.v8.internal.resourcemanagement.ResourceManagementPlugin 2 0 2026-02-11 18:37:16.541
+!MESSAGE CPU overload. Memory 4221545776 used of 4294967296
+
+!ENTRY com._1c.g5.v8.internal.resourcemanagement.ResourceManagementPlugin 2 0 2026-02-11 18:37:19.204
+!MESSAGE Critical CPU overload. Memory 4258834864 used of 4294967296
+
+!ENTRY org.eclipse.ui.navigator.resources 4 0 2026-02-11 18:37:20.843
+!MESSAGE Required filter org.eclipse.ui.navigator.resources.filters.workingSet is not present. Working set support will not function correctly.
+
+!ENTRY org.eclipse.ui.navigator.resources 4 0 2026-02-11 18:37:21.058
+!MESSAGE 
+
+!ENTRY com._1c.g5.v8.internal.resourcemanagement.ResourceManagementPlugin 2 0 2026-02-11 18:37:21.535
+!MESSAGE Critical CPU overload. Memory 4254518768 used of 4294967296
+
+!ENTRY com._1c.g5.v8.dt.md.ui 1 0 2026-02-11 19:22:24.939
+!MESSAGE Создается новый проект кофигурации Alexey
+
+!ENTRY com._1c.g5.v8.dt.core 1 0 2026-02-11 19:22:25.202
+!MESSAGE Project context is being started: Alexey (NEW_PROJECT)
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-11 19:22:31.692
+!MESSAGE Starting phase LINKING of context ProjectContext: Alexey
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-11 19:22:31.694
+!MESSAGE Starting phase INITIALIZATION of context ProjectContext: Alexey
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-11 19:22:34.771
+!MESSAGE Starting phase CHECKING of context ProjectContext: Alexey
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-11 19:22:34.788
+!MESSAGE Starting phase STORAGE_INITIALIZATION of context ProjectContext: Alexey
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-11 19:22:36.191
+!MESSAGE Starting phase RESOURCE_LOADING of context ProjectContext: Alexey
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-11 19:22:36.810
+!MESSAGE Starting phase POST_RESOURCE_LOADING of context ProjectContext: Alexey
+
+!ENTRY com._1c.g5.v8.dt.core 1 0 2026-02-11 19:22:37.419
+!MESSAGE Project context is started: Alexey
+
+!ENTRY com._1c.g5.v8.internal.resourcemanagement.ResourceManagementPlugin 2 0 2026-02-11 19:22:39.128
+!MESSAGE CPU overload. Memory 4159466144 used of 4294967296
+
+!ENTRY com._1c.g5.v8.internal.resourcemanagement.ResourceManagementPlugin 2 0 2026-02-11 19:22:44.495
+!MESSAGE Critical CPU overload. Memory 4246085920 used of 4294967296
+
+!ENTRY com._1c.g5.v8.dt.md.ui 1 0 2026-02-11 19:24:48.906
+!MESSAGE Создается новый проект внешних объектов Dorabotka
+
+!ENTRY com._1c.g5.v8.dt.core 1 0 2026-02-11 19:24:48.956
+!MESSAGE Project context is being started: Dorabotka (NEW_PROJECT)
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-11 19:24:48.957
+!MESSAGE Starting phase INITIALIZATION of context ProjectContext: Dorabotka
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-11 19:24:49.021
+!MESSAGE Starting phase CHECKING of context ProjectContext: Dorabotka
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-11 19:24:49.032
+!MESSAGE Starting phase STORAGE_INITIALIZATION of context ProjectContext: Dorabotka
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-11 19:24:49.403
+!MESSAGE Starting phase RESOURCE_LOADING of context ProjectContext: Dorabotka
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-11 19:24:49.582
+!MESSAGE Starting phase POST_RESOURCE_LOADING of context ProjectContext: Dorabotka
+
+!ENTRY com._1c.g5.v8.dt.core 1 0 2026-02-11 19:24:49.963
+!MESSAGE Project context is started: Dorabotka
+
+!ENTRY com.e1c.edt.ai.ui.common 1 0 2026-02-11 19:39:10.071
+!MESSAGE AI response /api/v1/create_session
+status code: 401
+duration: PT0.1584187S
+(POST https://code.1c.ai/api/v1/create_session) 401
+{"error":"No token provided","error_type":"no_token"}
+
+!ENTRY com.e1c.edt.ai.ui.common 1 0 2026-02-11 19:39:10.529
+!MESSAGE AI HTTP session response status code is 401
+
+!ENTRY com.e1c.edt.ai.ui.common 1 0 2026-02-11 19:39:11.296
+!MESSAGE AI HTTP session response status code is 401
+
+!ENTRY com.e1c.edt.ai.ui.common 1 0 2026-02-11 19:39:11.306
+!MESSAGE AI HTTP session response status code is 401
+
+!ENTRY com._1c.g5.v8.dt.ui 1 0 2026-02-11 21:39:29.230
+!MESSAGE EDT закрывается
+
+!ENTRY com._1c.g5.v8.dt.ui 1 0 2026-02-11 21:39:29.233
+!MESSAGE Существующий проект (на закрытии): Alexey, открыт: true
+
+!ENTRY com._1c.g5.v8.dt.ui 1 0 2026-02-11 21:39:29.235
+!MESSAGE Существующий проект (на закрытии): Dorabotka, открыт: true
+
+!ENTRY org.eclipse.e4.ui.workbench.swt 1 0 2026-02-11 21:39:35.646
+!MESSAGE Saving dialog settings
+
+!ENTRY com._1c.g5.v8.dt.core 1 0 2026-02-11 21:39:36.258
+!MESSAGE Project context is being stopped: Alexey (IDE_SHUTDOWN)-(com._1c.g5.v8.dt.core.platform.workspace-project)
+
+!ENTRY com._1c.g5.v8.internal.resourcemanagement.ResourceManagementPlugin 2 0 2026-02-11 21:39:36.383
+!MESSAGE CPU overload. Memory 3939782560 used of 4294967296
+
+!ENTRY com._1c.g5.v8.dt.core 1 0 2026-02-11 21:39:36.445
+!MESSAGE Project context is stopped: Alexey
+
+!ENTRY com._1c.g5.v8.dt.core 1 0 2026-02-11 21:39:36.448
+!MESSAGE Project context is being stopped: Dorabotka (IDE_SHUTDOWN)-(com._1c.g5.v8.dt.core.platform.workspace-project)
+
+!ENTRY com._1c.g5.v8.dt.core 1 0 2026-02-11 21:39:36.560
+!MESSAGE Project context is stopped: Dorabotka
+
+!ENTRY com._1c.g5.v8.internal.resourcemanagement.ResourceManagementPlugin 2 0 2026-02-11 21:39:39.996
+!MESSAGE Critical CPU overload. Memory 4237086296 used of 4294967296
+!SESSION 2026-02-12 22:39:16.774 -----------------------------------------------
+eclipse.buildId=2025.1.5.34
+java.version=17.0.16
+java.vendor=Axiom JSC
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=ru_RU
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -data C:\Project EDT
+
+!ENTRY com._1c.g5.v8.dt.core 1 0 2026-02-12 22:39:46.358
+!MESSAGE java.vm.name=OpenJDK 64-Bit Server VM
+
+!ENTRY com._1c.g5.v8.dt.core 1 0 2026-02-12 22:39:46.534
+!MESSAGE java.vm.info=mixed mode, sharing
+
+!ENTRY com.company1c.link.ide.edt 1 0 2026-02-12 22:39:52.936
+!MESSAGE iLOG: 1C:Link addon is initializing. Web config state is in C:\Project EDT\.metadata\.plugins\com.company1c.link.ide.edt
+
+!ENTRY org.eclipse.ui.navigator 4 0 2026-02-12 22:40:09.066
+!MESSAGE An extension already exists with id "org.eclipse.wst.server.ui.ServersView.content.root".
+
+!ENTRY com._1c.g5.v8.dt.core 1 0 2026-02-12 22:40:18.468
+!MESSAGE Project context is being started: Alexey (EXISTING_DATA_IMPORT)
+
+!ENTRY org.eclipse.ui.navigator.resources 4 0 2026-02-12 22:40:22.162
+!MESSAGE Required filter org.eclipse.ui.navigator.resources.filters.workingSet is not present. Working set support will not function correctly.
+
+!ENTRY org.eclipse.ui.navigator.resources 4 0 2026-02-12 22:40:22.164
+!MESSAGE 
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-12 22:40:28.317
+!MESSAGE Starting phase LINKING of context ProjectContext: Alexey
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-12 22:40:28.320
+!MESSAGE Starting phase INITIALIZATION of context ProjectContext: Alexey
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-12 22:40:30.502
+!MESSAGE Starting phase CHECKING of context ProjectContext: Alexey
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-12 22:40:30.521
+!MESSAGE Starting phase STORAGE_INITIALIZATION of context ProjectContext: Alexey
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-12 22:40:31.811
+!MESSAGE Starting phase RESOURCE_LOADING of context ProjectContext: Alexey
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-12 22:40:32.216
+!MESSAGE Starting phase POST_RESOURCE_LOADING of context ProjectContext: Alexey
+
+!ENTRY com._1c.g5.v8.dt.core 1 0 2026-02-12 22:40:32.552
+!MESSAGE Project context is started: Alexey
+
+!ENTRY com._1c.g5.v8.dt.core 1 0 2026-02-12 22:40:32.554
+!MESSAGE Project context is being started: Dorabotka (EXISTING_DATA_IMPORT)
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-12 22:40:32.555
+!MESSAGE Starting phase INITIALIZATION of context ProjectContext: Dorabotka
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 22:40:32.583
+!MESSAGE Обновление состояния рабочей области
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 22:40:32.598
+!MESSAGE Обновление состояния информационных баз
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-12 22:40:32.672
+!MESSAGE Starting phase CHECKING of context ProjectContext: Dorabotka
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-12 22:40:32.704
+!MESSAGE Starting phase STORAGE_INITIALIZATION of context ProjectContext: Dorabotka
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-12 22:40:33.245
+!MESSAGE Starting phase RESOURCE_LOADING of context ProjectContext: Dorabotka
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-12 22:40:33.388
+!MESSAGE Starting phase POST_RESOURCE_LOADING of context ProjectContext: Dorabotka
+
+!ENTRY com._1c.g5.v8.dt.core 1 0 2026-02-12 22:40:33.496
+!MESSAGE Project context is started: Dorabotka
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 22:40:33.499
+!MESSAGE Обновление состояния рабочей области
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 22:40:33.505
+!MESSAGE Обновление состояния информационных баз
+
+!ENTRY com.e1c.edt.ai.ui.common 1 0 2026-02-12 22:40:45.779
+!MESSAGE AI response /api/v1/create_session
+status code: 401
+duration: PT0.100497S
+(POST https://code.1c.ai/api/v1/create_session) 401
+{"error":"No token provided","error_type":"no_token"}
+
+!ENTRY com.e1c.edt.ai.ui.common 1 0 2026-02-12 22:40:45.874
+!MESSAGE AI HTTP session response status code is 401
+
+!ENTRY com.e1c.edt.ai.ui.common 1 0 2026-02-12 22:50:22.611
+!MESSAGE AI response /api/v1/create_session
+status code: 401
+duration: PT0.074378S
+(POST https://code.1c.ai/api/v1/create_session) 401
+{"error":"No token provided","error_type":"no_token"}
+
+!ENTRY com.e1c.edt.ai.ui.common 1 0 2026-02-12 22:50:22.668
+!MESSAGE AI HTTP session response status code is 401
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:07:57.844
+!MESSAGE Создание информационной базы Обучение EDT : Подготовка соединения
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:07:57.857
+!MESSAGE Создание информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:08:08.081
+!MESSAGE Обновление списка зарегистрированных информационных баз
+
+!ENTRY org.eclipse.equinox.security 1 0 2026-02-12 23:08:08.207
+!MESSAGE New keyring password generated. 
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:08:08.296
+!MESSAGE Обновление списка зарегистрированных информационных баз
+
+!ENTRY com._1c.g5.v8.dt.common 0 0 2026-02-12 23:09:16.219
+!MESSAGE Обновление приложений Alexey
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:09:16.257
+!MESSAGE Синхронизация информационной базы Обучение EDT с проектом Alexey
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:09:16.343
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:09:22.901
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:09:25.006
+!MESSAGE Загрузка конфигурации в информационную базу Обучение EDT : Подготовка соединения
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:09:25.014
+!MESSAGE Загрузка конфигурации в информационную базу Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:09:27.734
+!MESSAGE Обновление конфигурации базы данных информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:09:28.133
+!MESSAGE Получение идентификатора поколения данных в информационной базе Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:09:28.220
+!MESSAGE Установка соединения для проекта Alexey и информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:09:28.242
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:09:30.035
+!MESSAGE Установка соединения для проекта Alexey и информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:09:30.077
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:09:30.089
+!MESSAGE Проверка приложения "Обучение EDT"...
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:09:30.096
+!MESSAGE Получение изменений в информационной базе Обучение EDT для проекта Alexey
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:09:30.232
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:09:30.387
+!MESSAGE Получение списка изменений в информационной базе Обучение EDT : Подготовка соединения
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:09:30.402
+!MESSAGE Получение списка изменений в информационной базе Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:09:30.746
+!MESSAGE Установка соединения для проекта Alexey и информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:09:30.781
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:09:34.415
+!MESSAGE Запуск тонкого клиента для информационной базы Обучение EDT : Подготовка соединения
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:09:34.419
+!MESSAGE Запуск тонкого клиента для информационной базы Обучение EDT
+
+!ENTRY com.e1c.edt.ai.ui.common 1 0 2026-02-12 23:10:07.955
+!MESSAGE AI response /api/v1/create_session
+status code: 401
+duration: PT0.0924518S
+(POST https://code.1c.ai/api/v1/create_session) 401
+{"error":"No token provided","error_type":"no_token"}
+
+!ENTRY com.e1c.edt.ai.ui.common 1 0 2026-02-12 23:10:07.996
+!MESSAGE AI HTTP session response status code is 401
+
+!ENTRY com.e1c.edt.ai.ui.common 1 0 2026-02-12 23:10:08.781
+!MESSAGE AI HTTP session response status code is 401
+
+!ENTRY com._1c.g5.v8.dt.debug.core 1 0 2026-02-12 23:22:09.584
+!MESSAGE Сессия отладки завершилась: RuntimeSessionThreadGroup[name=Сеанс 2, sessionId=2, sessionUuid=bbd6d2ed-b33c-4cb3-8d20-6e2b892e9ce2]
+!STACK 0
+java.lang.RuntimeException: Снимок стека
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget.lambda$10(RuntimeDebugClientTarget.java:2447)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeSessionThreadGroup.terminate(RuntimeSessionThreadGroup.java:259)
+	at com._1c.g5.v8.dt.internal.launching.core.launchconfigurations.RuntimeClientLaunchDelegate.terminateDebugSession(RuntimeClientLaunchDelegate.java:710)
+	at com._1c.g5.v8.dt.internal.launching.core.launchconfigurations.RuntimeClientLaunchDelegate.checkExistingDebugSessions(RuntimeClientLaunchDelegate.java:402)
+	at com._1c.g5.v8.dt.internal.launching.core.launchconfigurations.RuntimeClientLaunchDelegate.lambda$0(RuntimeClientLaunchDelegate.java:176)
+	at com._1c.g5.v8.dt.common.runtime.ProgressMonitors.runWithSubMonitor(ProgressMonitors.java:361)
+	at com._1c.g5.v8.dt.internal.launching.core.launchconfigurations.RuntimeClientLaunchDelegate.doLaunch(RuntimeClientLaunchDelegate.java:150)
+	at com._1c.g5.v8.dt.debug.core.launchconfigurations.CustomErrorHandlingLaunchDelegate.launch(CustomErrorHandlingLaunchDelegate.java:56)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:805)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:716)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin.buildAndLaunch(DebugUIPlugin.java:1040)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin$1.run(DebugUIPlugin.java:1243)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY com._1c.g5.v8.dt.debug.core 1 0 2026-02-12 23:22:09.607
+!MESSAGE Сессия отладки завершилась: RuntimeSessionThreadGroup[name=Сеанс 2, sessionId=2, sessionUuid=bbd6d2ed-b33c-4cb3-8d20-6e2b892e9ce2]
+!STACK 0
+java.lang.RuntimeException: Снимок стека
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget.lambda$10(RuntimeDebugClientTarget.java:2447)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeSessionThreadGroup.terminate(RuntimeSessionThreadGroup.java:259)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget$ChangeNotifier.processThreadTerminated(RuntimeDebugClientTarget.java:2525)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget$ChangeNotifier.lambda$4(RuntimeDebugClientTarget.java:2499)
+	at java.base/java.util.Optional.ifPresentOrElse(Optional.java:198)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget$ChangeNotifier.handleEvent(RuntimeDebugClientTarget.java:2498)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget$ChangeNotifier.handleDebugEvents(RuntimeDebugClientTarget.java:2480)
+	at org.eclipse.debug.core.DebugPlugin$EventNotifier.run(DebugPlugin.java:1265)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.debug.core.DebugPlugin$EventNotifier.dispatch(DebugPlugin.java:1299)
+	at org.eclipse.debug.core.DebugPlugin$EventDispatchJob.run(DebugPlugin.java:498)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:22:10.394
+!MESSAGE Установка соединения для проекта Alexey и информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:22:10.407
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:22:15.557
+!MESSAGE Обновление приложения "Обучение EDT"...
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:22:15.564
+!MESSAGE Обновление информационной базы Обучение EDT в соответствии с конфигурацией из проекта Alexey
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:22:15.659
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:22:16.135
+!MESSAGE Загрузка 2 объектов конфигурации в информационную базу Обучение EDT : Подготовка соединения
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:22:16.152
+!MESSAGE Загрузка 2 объектов конфигурации в информационную базу Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:22:18.187
+!MESSAGE Обновление конфигурации базы данных информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:22:18.432
+!MESSAGE Получение идентификатора поколения данных в информационной базе Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:22:18.590
+!MESSAGE Установка соединения для проекта Alexey и информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:22:18.599
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:22:19.404
+!MESSAGE Запуск тонкого клиента для информационной базы Обучение EDT : Подготовка соединения
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:22:19.408
+!MESSAGE Запуск тонкого клиента для информационной базы Обучение EDT
+
+!ENTRY com.e1c.edt.ai.ui.common 1 0 2026-02-12 23:25:35.439
+!MESSAGE AI response /api/v1/create_session
+status code: 401
+duration: PT0.4158161S
+(POST https://code.1c.ai/api/v1/create_session) 401
+{"error":"No token provided","error_type":"no_token"}
+
+!ENTRY com.e1c.edt.ai.ui.common 1 0 2026-02-12 23:25:35.488
+!MESSAGE AI HTTP session response status code is 401
+
+!ENTRY com.e1c.edt.ai.ui.common 1 0 2026-02-12 23:25:35.587
+!MESSAGE AI HTTP session response status code is 401
+
+!ENTRY com._1c.g5.v8.dt.debug.core 1 0 2026-02-12 23:26:13.293
+!MESSAGE Сессия отладки завершилась: RuntimeSessionThreadGroup[name=Сеанс 5, sessionId=5, sessionUuid=aeee0081-3138-4ea0-9052-fa0a130b8fe8]
+!STACK 0
+java.lang.RuntimeException: Снимок стека
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget.lambda$10(RuntimeDebugClientTarget.java:2447)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeSessionThreadGroup.terminate(RuntimeSessionThreadGroup.java:259)
+	at com._1c.g5.v8.dt.internal.launching.core.launchconfigurations.RuntimeClientLaunchDelegate.terminateDebugSession(RuntimeClientLaunchDelegate.java:710)
+	at com._1c.g5.v8.dt.internal.launching.core.launchconfigurations.RuntimeClientLaunchDelegate.checkExistingDebugSessions(RuntimeClientLaunchDelegate.java:402)
+	at com._1c.g5.v8.dt.internal.launching.core.launchconfigurations.RuntimeClientLaunchDelegate.lambda$0(RuntimeClientLaunchDelegate.java:176)
+	at com._1c.g5.v8.dt.common.runtime.ProgressMonitors.runWithSubMonitor(ProgressMonitors.java:361)
+	at com._1c.g5.v8.dt.internal.launching.core.launchconfigurations.RuntimeClientLaunchDelegate.doLaunch(RuntimeClientLaunchDelegate.java:150)
+	at com._1c.g5.v8.dt.debug.core.launchconfigurations.CustomErrorHandlingLaunchDelegate.launch(CustomErrorHandlingLaunchDelegate.java:56)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:805)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:716)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin.buildAndLaunch(DebugUIPlugin.java:1040)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin$1.run(DebugUIPlugin.java:1243)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY com._1c.g5.v8.dt.debug.core 1 0 2026-02-12 23:26:13.328
+!MESSAGE Сессия отладки завершилась: RuntimeSessionThreadGroup[name=Сеанс 5, sessionId=5, sessionUuid=aeee0081-3138-4ea0-9052-fa0a130b8fe8]
+!STACK 0
+java.lang.RuntimeException: Снимок стека
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget.lambda$10(RuntimeDebugClientTarget.java:2447)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeSessionThreadGroup.terminate(RuntimeSessionThreadGroup.java:259)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget$ChangeNotifier.processThreadTerminated(RuntimeDebugClientTarget.java:2525)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget$ChangeNotifier.lambda$4(RuntimeDebugClientTarget.java:2499)
+	at java.base/java.util.Optional.ifPresentOrElse(Optional.java:198)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget$ChangeNotifier.handleEvent(RuntimeDebugClientTarget.java:2498)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget$ChangeNotifier.handleDebugEvents(RuntimeDebugClientTarget.java:2480)
+	at org.eclipse.debug.core.DebugPlugin$EventNotifier.run(DebugPlugin.java:1265)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.debug.core.DebugPlugin$EventNotifier.dispatch(DebugPlugin.java:1299)
+	at org.eclipse.debug.core.DebugPlugin$EventDispatchJob.run(DebugPlugin.java:498)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:26:14.138
+!MESSAGE Установка соединения для проекта Alexey и информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:26:14.162
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:26:16.757
+!MESSAGE Обновление приложения "Обучение EDT"...
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:26:16.760
+!MESSAGE Обновление информационной базы Обучение EDT в соответствии с конфигурацией из проекта Alexey
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:26:16.804
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:26:17.293
+!MESSAGE Загрузка 2 объектов конфигурации в информационную базу Обучение EDT : Подготовка соединения
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:26:17.299
+!MESSAGE Загрузка 2 объектов конфигурации в информационную базу Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:26:19.204
+!MESSAGE Обновление конфигурации базы данных информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:26:19.438
+!MESSAGE Получение идентификатора поколения данных в информационной базе Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:26:19.579
+!MESSAGE Установка соединения для проекта Alexey и информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:26:19.591
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:26:20.630
+!MESSAGE Запуск тонкого клиента для информационной базы Обучение EDT : Подготовка соединения
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:26:20.635
+!MESSAGE Запуск тонкого клиента для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.md.ui.extension 1 0 2026-02-12 23:29:11.050
+!MESSAGE Создается новый проект расширения РасширениеAlexey
+
+!ENTRY com._1c.g5.v8.dt.core 1 0 2026-02-12 23:29:11.295
+!MESSAGE Project context is being started: Alexey.РасширениеAlexey (NEW_PROJECT)
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-12 23:29:11.296
+!MESSAGE Starting phase INITIALIZATION of context ProjectContext: Alexey.РасширениеAlexey
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-12 23:29:11.347
+!MESSAGE Starting phase CHECKING of context ProjectContext: Alexey.РасширениеAlexey
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-12 23:29:11.356
+!MESSAGE Starting phase STORAGE_INITIALIZATION of context ProjectContext: Alexey.РасширениеAlexey
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-12 23:29:11.695
+!MESSAGE Starting phase RESOURCE_LOADING of context ProjectContext: Alexey.РасширениеAlexey
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:29:11.829
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.lifecycle 1 0 2026-02-12 23:29:11.869
+!MESSAGE Starting phase POST_RESOURCE_LOADING of context ProjectContext: Alexey.РасширениеAlexey
+
+!ENTRY com._1c.g5.v8.dt.core 1 0 2026-02-12 23:29:12.083
+!MESSAGE Project context is started: Alexey.РасширениеAlexey
+
+!ENTRY com._1c.g5.v8.dt.debug.core 1 0 2026-02-12 23:31:31.078
+!MESSAGE Сессия отладки завершилась: RuntimeSessionThreadGroup[name=Сеанс 8, sessionId=8, sessionUuid=a75aff23-f9b9-4d4e-858a-2389376ff050]
+!STACK 0
+java.lang.RuntimeException: Снимок стека
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget.lambda$10(RuntimeDebugClientTarget.java:2447)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeSessionThreadGroup.terminate(RuntimeSessionThreadGroup.java:259)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget$ChangeNotifier.processThreadTerminated(RuntimeDebugClientTarget.java:2525)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget$ChangeNotifier.lambda$4(RuntimeDebugClientTarget.java:2499)
+	at java.base/java.util.Optional.ifPresentOrElse(Optional.java:198)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget$ChangeNotifier.handleEvent(RuntimeDebugClientTarget.java:2498)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget$ChangeNotifier.handleDebugEvents(RuntimeDebugClientTarget.java:2480)
+	at org.eclipse.debug.core.DebugPlugin$EventNotifier.run(DebugPlugin.java:1265)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.debug.core.DebugPlugin$EventNotifier.dispatch(DebugPlugin.java:1299)
+	at org.eclipse.debug.core.DebugPlugin$EventDispatchJob.run(DebugPlugin.java:498)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY com._1c.g5.v8.dt.debug.core 1 0 2026-02-12 23:31:31.093
+!MESSAGE Сессия отладки завершилась: RuntimeSessionThreadGroup[name=Сеанс 8, sessionId=8, sessionUuid=a75aff23-f9b9-4d4e-858a-2389376ff050]
+!STACK 0
+java.lang.RuntimeException: Снимок стека
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget.lambda$10(RuntimeDebugClientTarget.java:2447)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeSessionThreadGroup.terminate(RuntimeSessionThreadGroup.java:259)
+	at com._1c.g5.v8.dt.internal.launching.core.launchconfigurations.RuntimeClientLaunchDelegate.terminateDebugSession(RuntimeClientLaunchDelegate.java:710)
+	at com._1c.g5.v8.dt.internal.launching.core.launchconfigurations.RuntimeClientLaunchDelegate.checkExistingDebugSessions(RuntimeClientLaunchDelegate.java:402)
+	at com._1c.g5.v8.dt.internal.launching.core.launchconfigurations.RuntimeClientLaunchDelegate.lambda$0(RuntimeClientLaunchDelegate.java:176)
+	at com._1c.g5.v8.dt.common.runtime.ProgressMonitors.runWithSubMonitor(ProgressMonitors.java:361)
+	at com._1c.g5.v8.dt.internal.launching.core.launchconfigurations.RuntimeClientLaunchDelegate.doLaunch(RuntimeClientLaunchDelegate.java:150)
+	at com._1c.g5.v8.dt.debug.core.launchconfigurations.CustomErrorHandlingLaunchDelegate.launch(CustomErrorHandlingLaunchDelegate.java:56)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:805)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:716)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin.buildAndLaunch(DebugUIPlugin.java:1040)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin$1.run(DebugUIPlugin.java:1243)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:31:31.971
+!MESSAGE Установка соединения для проекта Alexey и информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:31:31.983
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:31:34.068
+!MESSAGE Обновление приложения "Обучение EDT"...
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:31:34.071
+!MESSAGE Обновление информационной базы Обучение EDT в соответствии с конфигурацией из проекта Alexey
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:31:34.168
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:31:34.178
+!MESSAGE Обновление информационной базы "Обучение EDT"
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:31:34.199
+!MESSAGE Обновление конфигурации базы данных информационной базы Обучение EDT : Подготовка соединения
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:31:34.203
+!MESSAGE Обновление конфигурации базы данных информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:31:34.206
+!MESSAGE Обновление конфигурации базы данных информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:31:34.460
+!MESSAGE Обновление информационной базы Обучение EDT в соответствии с конфигурацией из проекта Alexey.РасширениеAlexey
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:31:34.573
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:31:35.063
+!MESSAGE Загрузка конфигурации в информационную базу Обучение EDT : Подготовка соединения
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:31:35.069
+!MESSAGE Загрузка конфигурации в информационную базу Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:31:37.488
+!MESSAGE Обновление конфигурации базы данных информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:31:37.734
+!MESSAGE Получение идентификатора поколения данных в информационной базе Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.launching.core 4 0 2026-02-12 23:31:37.804
+!MESSAGE Генерация выгрузок для проекта внешних отчетов и обработок Dorabotka отключена
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:31:37.805
+!MESSAGE Установка соединения для проекта Alexey и информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:31:37.814
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:31:38.965
+!MESSAGE Запуск тонкого клиента для информационной базы Обучение EDT : Подготовка соединения
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:31:38.968
+!MESSAGE Запуск тонкого клиента для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.debug.core 1 0 2026-02-12 23:32:41.046
+!MESSAGE Сессия отладки завершилась: RuntimeSessionThreadGroup[name=Сеанс 11, sessionId=11, sessionUuid=92aa0b56-cbfc-45a1-b0b9-92e119a08d08]
+!STACK 0
+java.lang.RuntimeException: Снимок стека
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget.lambda$10(RuntimeDebugClientTarget.java:2447)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeSessionThreadGroup.terminate(RuntimeSessionThreadGroup.java:259)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget$ChangeNotifier.processThreadTerminated(RuntimeDebugClientTarget.java:2525)
+	at java.base/java.util.Optional.ifPresent(Optional.java:178)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget$ChangeNotifier.lambda$4(RuntimeDebugClientTarget.java:2499)
+	at java.base/java.util.Optional.ifPresentOrElse(Optional.java:198)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget$ChangeNotifier.handleEvent(RuntimeDebugClientTarget.java:2498)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget$ChangeNotifier.handleDebugEvents(RuntimeDebugClientTarget.java:2480)
+	at org.eclipse.debug.core.DebugPlugin$EventNotifier.run(DebugPlugin.java:1265)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.debug.core.DebugPlugin$EventNotifier.dispatch(DebugPlugin.java:1299)
+	at org.eclipse.debug.core.DebugPlugin$EventDispatchJob.run(DebugPlugin.java:498)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY com._1c.g5.v8.dt.debug.core 1 0 2026-02-12 23:32:41.057
+!MESSAGE Сессия отладки завершилась: RuntimeSessionThreadGroup[name=Сеанс 11, sessionId=11, sessionUuid=92aa0b56-cbfc-45a1-b0b9-92e119a08d08]
+!STACK 0
+java.lang.RuntimeException: Снимок стека
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget.lambda$10(RuntimeDebugClientTarget.java:2447)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeSessionThreadGroup.terminate(RuntimeSessionThreadGroup.java:259)
+	at com._1c.g5.v8.dt.internal.launching.core.launchconfigurations.RuntimeClientLaunchDelegate.terminateDebugSession(RuntimeClientLaunchDelegate.java:710)
+	at com._1c.g5.v8.dt.internal.launching.core.launchconfigurations.RuntimeClientLaunchDelegate.checkExistingDebugSessions(RuntimeClientLaunchDelegate.java:402)
+	at com._1c.g5.v8.dt.internal.launching.core.launchconfigurations.RuntimeClientLaunchDelegate.lambda$0(RuntimeClientLaunchDelegate.java:176)
+	at com._1c.g5.v8.dt.common.runtime.ProgressMonitors.runWithSubMonitor(ProgressMonitors.java:361)
+	at com._1c.g5.v8.dt.internal.launching.core.launchconfigurations.RuntimeClientLaunchDelegate.doLaunch(RuntimeClientLaunchDelegate.java:150)
+	at com._1c.g5.v8.dt.debug.core.launchconfigurations.CustomErrorHandlingLaunchDelegate.launch(CustomErrorHandlingLaunchDelegate.java:56)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:805)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:716)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin.buildAndLaunch(DebugUIPlugin.java:1040)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin$1.run(DebugUIPlugin.java:1243)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:32:41.542
+!MESSAGE Установка соединения для проекта Alexey и информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:32:41.550
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:32:41.555
+!MESSAGE Проверка приложения "Обучение EDT"...
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:32:41.558
+!MESSAGE Получение изменений в информационной базе Обучение EDT для проекта Alexey
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:32:41.628
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:32:41.642
+!MESSAGE Получение изменений в информационной базе Обучение EDT для проекта Alexey.РасширениеAlexey
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:32:41.732
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:32:41.758
+!MESSAGE Получение списка изменений в информационной базе Обучение EDT : Подготовка соединения
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:32:41.762
+!MESSAGE Получение списка изменений в информационной базе Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.launching.core 4 0 2026-02-12 23:32:41.903
+!MESSAGE Генерация выгрузок для проекта внешних отчетов и обработок Dorabotka отключена
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:32:41.904
+!MESSAGE Установка соединения для проекта Alexey и информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:32:41.912
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:32:42.867
+!MESSAGE Запуск тонкого клиента для информационной базы Обучение EDT : Подготовка соединения
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:32:42.871
+!MESSAGE Запуск тонкого клиента для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.debug.core 1 0 2026-02-12 23:32:56.741
+!MESSAGE Сессия отладки завершилась: RuntimeSessionThreadGroup[name=Сеанс 12, sessionId=12, sessionUuid=698e77a9-f7f6-46a9-b475-2299e33f600a]
+!STACK 0
+java.lang.RuntimeException: Снимок стека
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget.lambda$10(RuntimeDebugClientTarget.java:2447)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeSessionThreadGroup.removeThread(RuntimeSessionThreadGroup.java:203)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget.removeThread(RuntimeDebugClientTarget.java:1911)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget.handleDebugTargetTerminate(RuntimeDebugClientTarget.java:1067)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeEventDispatchJob.processDebugTargetTerminateEvent(RuntimeEventDispatchJob.java:366)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeEventDispatchJob.processEvent(RuntimeEventDispatchJob.java:229)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeEventDispatchJob.run(RuntimeEventDispatchJob.java:155)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:33:54.287
+!MESSAGE Установка соединения для проекта Alexey и информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:33:54.296
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:33:54.299
+!MESSAGE Проверка приложения "Обучение EDT"...
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:33:54.301
+!MESSAGE Получение изменений в информационной базе Обучение EDT для проекта Alexey
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:33:54.378
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:33:54.391
+!MESSAGE Получение изменений в информационной базе Обучение EDT для проекта Alexey.РасширениеAlexey
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:33:54.480
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.launching.core 4 0 2026-02-12 23:33:54.504
+!MESSAGE Генерация выгрузок для проекта внешних отчетов и обработок Dorabotka отключена
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:33:54.505
+!MESSAGE Установка соединения для проекта Alexey и информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:33:54.514
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:33:55.209
+!MESSAGE Запуск тонкого клиента для информационной базы Обучение EDT : Подготовка соединения
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:33:55.211
+!MESSAGE Запуск тонкого клиента для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.debug.core 1 0 2026-02-12 23:34:06.344
+!MESSAGE Сессия отладки завершилась: RuntimeSessionThreadGroup[name=Сеанс 13, sessionId=13, sessionUuid=a39af34e-c016-46a7-81bf-a9a88fc5cf18]
+!STACK 0
+java.lang.RuntimeException: Снимок стека
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget.lambda$10(RuntimeDebugClientTarget.java:2447)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeSessionThreadGroup.removeThread(RuntimeSessionThreadGroup.java:203)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget.removeThread(RuntimeDebugClientTarget.java:1911)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeDebugClientTarget.handleDebugTargetTerminate(RuntimeDebugClientTarget.java:1067)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeEventDispatchJob.processDebugTargetTerminateEvent(RuntimeEventDispatchJob.java:366)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeEventDispatchJob.processEvent(RuntimeEventDispatchJob.java:229)
+	at com._1c.g5.v8.dt.internal.debug.core.model.RuntimeEventDispatchJob.run(RuntimeEventDispatchJob.java:155)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.core.jobs 4 2 2026-02-12 23:35:20.385
+!MESSAGE Произошла внутренняя ошибка: "Debug Evaluation job".
+!STACK 0
+java.lang.IllegalArgumentException: Engine is disposed
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143)
+	at com._1c.g5.v8.dt.internal.debug.core.model.evaluation.RuntimeEvaluationEngine.checkEngine(RuntimeEvaluationEngine.java:290)
+	at com._1c.g5.v8.dt.internal.debug.core.model.evaluation.RuntimeEvaluationEngine.evaluateExpression(RuntimeEvaluationEngine.java:80)
+	at com._1c.g5.v8.dt.debug.core.model.evaluation.EvaluationJob.run(EvaluationJob.java:131)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.core.jobs 4 2 2026-02-12 23:35:23.125
+!MESSAGE Произошла внутренняя ошибка: "Debug Evaluation job".
+!STACK 0
+java.lang.IllegalArgumentException: Engine is disposed
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143)
+	at com._1c.g5.v8.dt.internal.debug.core.model.evaluation.RuntimeEvaluationEngine.checkEngine(RuntimeEvaluationEngine.java:290)
+	at com._1c.g5.v8.dt.internal.debug.core.model.evaluation.RuntimeEvaluationEngine.evaluateExpression(RuntimeEvaluationEngine.java:80)
+	at com._1c.g5.v8.dt.debug.core.model.evaluation.EvaluationJob.run(EvaluationJob.java:131)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.core.jobs 4 2 2026-02-12 23:35:35.127
+!MESSAGE Произошла внутренняя ошибка: "Debug Evaluation job".
+!STACK 0
+java.lang.IllegalArgumentException: Engine is disposed
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143)
+	at com._1c.g5.v8.dt.internal.debug.core.model.evaluation.RuntimeEvaluationEngine.checkEngine(RuntimeEvaluationEngine.java:290)
+	at com._1c.g5.v8.dt.internal.debug.core.model.evaluation.RuntimeEvaluationEngine.evaluateExpression(RuntimeEvaluationEngine.java:80)
+	at com._1c.g5.v8.dt.debug.core.model.evaluation.EvaluationJob.run(EvaluationJob.java:131)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.core.jobs 4 2 2026-02-12 23:35:37.825
+!MESSAGE Произошла внутренняя ошибка: "Debug Evaluation job".
+!STACK 0
+java.lang.IllegalArgumentException: Engine is disposed
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143)
+	at com._1c.g5.v8.dt.internal.debug.core.model.evaluation.RuntimeEvaluationEngine.checkEngine(RuntimeEvaluationEngine.java:290)
+	at com._1c.g5.v8.dt.internal.debug.core.model.evaluation.RuntimeEvaluationEngine.evaluateExpression(RuntimeEvaluationEngine.java:80)
+	at com._1c.g5.v8.dt.debug.core.model.evaluation.EvaluationJob.run(EvaluationJob.java:131)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.ui 4 4 2026-02-12 23:37:18.650
+!MESSAGE Plug-in 'com._1c.g5.v8.dt.debug.ui' contributed an invalid Menu Extension (Path: 'org.eclipse.ui.run' is invalid): com._1c.g5.v8.dt.debug.ui.actions.toolbar.ConfigureDebugAreas
+
+!ENTRY org.eclipse.ui 4 4 2026-02-12 23:37:18.652
+!MESSAGE Plug-in 'com._1c.g5.v8.dt.debug.ui' contributed an invalid Menu Extension (Path: 'org.eclipse.ui.run' is invalid): com._1c.g5.v8.dt.debug.ui.actions.toolbar.Connect
+
+!ENTRY org.eclipse.ui 4 4 2026-02-12 23:37:42.915
+!MESSAGE Plug-in 'com._1c.g5.v8.dt.debug.ui' contributed an invalid Menu Extension (Path: 'org.eclipse.ui.run' is invalid): com._1c.g5.v8.dt.debug.ui.actions.toolbar.ConfigureDebugAreas
+
+!ENTRY org.eclipse.ui 4 4 2026-02-12 23:37:42.917
+!MESSAGE Plug-in 'com._1c.g5.v8.dt.debug.ui' contributed an invalid Menu Extension (Path: 'org.eclipse.ui.run' is invalid): com._1c.g5.v8.dt.debug.ui.actions.toolbar.Connect
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:38:40.132
+!MESSAGE Установка соединения для проекта Alexey и информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:38:40.141
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:38:40.145
+!MESSAGE Проверка приложения "Обучение EDT"...
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:38:40.146
+!MESSAGE Получение изменений в информационной базе Обучение EDT для проекта Alexey
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:38:40.242
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:38:40.255
+!MESSAGE Получение изменений в информационной базе Обучение EDT для проекта Alexey.РасширениеAlexey
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:38:40.347
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:38:40.371
+!MESSAGE Установка соединения для проекта Alexey и информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:38:40.379
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:38:40.388
+!MESSAGE Запуск тонкого клиента для информационной базы Обучение EDT : Подготовка соединения
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:38:40.391
+!MESSAGE Запуск тонкого клиента для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:38:53.985
+!MESSAGE Установка соединения для проекта Alexey и информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:38:53.998
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:38:54.892
+!MESSAGE Получение списка расширений конфигурации в информационной базе Обучение EDT : Подготовка соединения
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:38:54.897
+!MESSAGE Получение списка расширений конфигурации в информационной базе Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.platform.services.ui 8 0 2026-02-12 23:40:37.474
+!MESSAGE Deploying application has been cancelled because deployment dialog was cancelled.
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:40:47.993
+!MESSAGE Установка соединения для проекта Alexey и информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:40:48.006
+!MESSAGE Соединение с агентом конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:40:48.836
+!MESSAGE Получение списка расширений конфигурации в информационной базе Обучение EDT : Подготовка соединения
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:40:48.840
+!MESSAGE Получение списка расширений конфигурации в информационной базе Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.ui 1 0 2026-02-12 23:46:26.074
+!MESSAGE EDT закрывается
+
+!ENTRY com._1c.g5.v8.dt.ui 1 0 2026-02-12 23:46:26.075
+!MESSAGE Существующий проект (на закрытии): Alexey, открыт: true
+
+!ENTRY com._1c.g5.v8.dt.ui 1 0 2026-02-12 23:46:26.076
+!MESSAGE Существующий проект (на закрытии): Alexey.РасширениеAlexey, открыт: true
+
+!ENTRY com._1c.g5.v8.dt.ui 1 0 2026-02-12 23:46:26.078
+!MESSAGE Существующий проект (на закрытии): Dorabotka, открыт: true
+
+!ENTRY org.eclipse.e4.ui.workbench.swt 1 0 2026-02-12 23:46:29.250
+!MESSAGE Saving dialog settings
+
+!ENTRY com._1c.g5.v8.dt.core 1 0 2026-02-12 23:46:29.577
+!MESSAGE Project context is being stopped: Alexey (IDE_SHUTDOWN)-(com._1c.g5.v8.dt.core.platform.workspace-project)
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:46:29.666
+!MESSAGE Остановка агента конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.common 0 0 2026-02-12 23:46:29.979
+!MESSAGE Очистка ресурсов приложения Обучение EDT проекта Alexey
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:46:29.985
+!MESSAGE Разрыв соединения между проектом Alexey и информационной базой Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.core 1 0 2026-02-12 23:46:30.006
+!MESSAGE Project context is stopped: Alexey
+
+!ENTRY com._1c.g5.v8.dt.core 1 0 2026-02-12 23:46:30.010
+!MESSAGE Project context is being stopped: Alexey.РасширениеAlexey (IDE_SHUTDOWN)-(com._1c.g5.v8.dt.core.platform.workspace-project)
+
+!ENTRY com._1c.g5.v8.dt.common 8 0 2026-02-12 23:46:30.057
+!MESSAGE Остановка агента конфигуратора для информационной базы Обучение EDT
+
+!ENTRY com._1c.g5.v8.dt.core 1 0 2026-02-12 23:46:30.099
+!MESSAGE Project context is stopped: Alexey.РасширениеAlexey
+
+!ENTRY com._1c.g5.v8.dt.core 1 0 2026-02-12 23:46:30.100
+!MESSAGE Project context is being stopped: Dorabotka (IDE_SHUTDOWN)-(com._1c.g5.v8.dt.core.platform.workspace-project)
+
+!ENTRY com._1c.g5.v8.dt.core 1 0 2026-02-12 23:46:30.165
+!MESSAGE Project context is stopped: Dorabotka

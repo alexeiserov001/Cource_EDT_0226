@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bf99d837-5c9b-4deb-a2f3-7d4a8d813082">
+  <producedTypes>
+    <objectType typeId="d0cbd067-ca6e-40a4-8c00-3bbd2c25b2fd" valueTypeId="664825fe-d2f3-4457-bcce-46d1e5b8ac8a"/>
+    <refType typeId="ceb8a36a-1d38-4cf8-9621-400de75325c4" valueTypeId="b11e02f1-a82d-4383-97d0-762801849e19"/>
+    <selectionType typeId="0b7b62af-1071-444b-9010-99316c6c7ead" valueTypeId="f0508352-0aa6-4305-b681-2168c4ba0ebc"/>
+    <listType typeId="bf19e455-905b-4b2a-bf55-c26bfe59d327" valueTypeId="64b87046-c4c1-4ed8-96f3-87bd75ee7ab3"/>
+    <managerType typeId="769a0300-9c75-4f79-a712-797a55dbd241" valueTypeId="d8323bd7-62b8-4d00-a68d-af52559a5b95"/>
+  </producedTypes>
+  <name>Номенклатура</name>
+  <synonym>
+    <key>ru</key>
+    <value>Номенклатура</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Номенклатура.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Номенклатура.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>11</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.Номенклатура.Form.ФормаЭлемента</defaultObjectForm>
+  <forms uuid="67fc8572-cff0-4ee2-a878-e37861c2a23d">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

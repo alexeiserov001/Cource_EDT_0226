@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Configuration.РасширениеAlexey" id="1e18921b-db66-49ed-8267-4ef0209076c0" configVersion="35fdd4814554370f42a958b541b5ec24c064f69e"/>
+		<Metadata name="Configuration.РасширениеAlexey.CommandInterface" id="de2dd71e-7e21-4314-9ca8-1383cc2bc626.a" configVersion="fdaec039eea90396e8275a4185f01ff2ce9f09af"/>
+		<Metadata name="Configuration.РасширениеAlexey.MainSectionCommandInterface" id="de2dd71e-7e21-4314-9ca8-1383cc2bc626.9" configVersion="fdaec039eea90396e8275a4185f01ff2ce9f09af"/>
+		<Metadata name="Language.Русский" id="d7b695f8-91aa-41c9-89f4-02d77a6a1a68" configVersion="d486c5897f2647db3dc5b7397caf7ee69cf01725"/>
+		<Metadata name="Role.Расш1_ОсновнаяРоль" id="0ab4d816-39e4-49ad-96c5-5e799e84af27" configVersion="79ef08c79f4092e83b3148cf50126962217f3e6b"/>
+		<Metadata name="Role.Расш1_ОсновнаяРоль.Rights" id="0ab4d816-39e4-49ad-96c5-5e799e84af27.0" configVersion="945ca08e5fa00dd442aaa42b9afe0f4ca7f73d26"/>
+	</ConfigVersions>
+</ConfigDumpInfo>

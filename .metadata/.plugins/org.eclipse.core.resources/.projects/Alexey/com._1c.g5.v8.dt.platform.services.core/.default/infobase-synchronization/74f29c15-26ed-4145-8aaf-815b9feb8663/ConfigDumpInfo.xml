@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog.Номенклатура" id="bf99d837-5c9b-4deb-a2f3-7d4a8d813082" configVersion="bb53fd79e4ab3842a7ef651a3b0ffa5600000000"/>
+		<Metadata name="Catalog.Номенклатура.Form.ФормаЭлемента" id="67fc8572-cff0-4ee2-a878-e37861c2a23d" configVersion="6950bc88ed721b45a2c0b3b790fda45100000000"/>
+		<Metadata name="Catalog.Номенклатура.Form.ФормаЭлемента.Form" id="67fc8572-cff0-4ee2-a878-e37861c2a23d.0" configVersion="6ea9b77890a06b44819289b1be1b19f900000000"/>
+		<Metadata name="CommonModule.ОбщийМодуль1" id="099a09ef-e9cd-44da-a519-48f1e4322258" configVersion="8d679e8685452147a551b5f8b8428b0300000000"/>
+		<Metadata name="CommonModule.ОбщийМодуль1.Module" id="099a09ef-e9cd-44da-a519-48f1e4322258.0" configVersion="907a15c35bf52943966ddedb0eb0cc1d00000000"/>
+		<Metadata name="Configuration.Alexey" id="cf3ae461-9593-490f-b345-afff4fd63dd5" configVersion="c984d623c00f3f4d9a7faa564601e59f00000000"/>
+		<Metadata name="Configuration.Alexey.CommandInterface" id="3fd7adac-145c-4614-a671-c682ff145fb5.a" configVersion="9c07bab4c7494e46aab06a87c3b86d1b00000000"/>
+		<Metadata name="Configuration.Alexey.MainSectionCommandInterface" id="3fd7adac-145c-4614-a671-c682ff145fb5.9" configVersion="5dea8efaab79624fa578327d9ffe8ebc00000000"/>
+		<Metadata name="Language.Русский" id="a9a56ec0-51e9-4472-b261-d7eb07ea1b62" configVersion="4ed3e9dee4d54d4484404f6b57542df000000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
